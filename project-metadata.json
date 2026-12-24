@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-media-safe-area-audit",
+  "title": "Media Safe Area Audit",
+  "summary": "Identify rectangles outside a safe frame",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Bounded JSON; synthetic example and contract cases included",
+    "outputs": "Deterministic JSON decision evidence; no external side effects",
+    "limitations": "Offline reference implementation; evaluates supplied observations only, does not certify live systems."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py",
+    "cases.json"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "media",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation",
+    "observability"
+  ],
+  "hashtags": [
+    "#media",
+    "#python",
+    "#opensource",
+    "#unlimitedbdlabs",
+    "#automation",
+    "#observability"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Identify rectangles outside a safe frame",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
