@@ -1,31 +1,171 @@
 [
-  [
+ [
+  {
+   "width": 1080,
+   "height": 1920,
+   "margins": {
+    "left": 60,
+    "right": 120,
+    "top": 220,
+    "bottom": 420
+   },
+   "boxes": {
+    "title": [
+     80,
+     260,
+     860,
+     180
+    ],
+    "caption": [
+     90,
+     1420,
+     840,
+     130
+    ],
+    "logo": [
+     900,
+     240,
+     120,
+     120
+    ]
+   }
+  },
+  {
+   "passed": false,
+   "checked": 3,
+   "outside": [
     {
-      "rectangles": [
-        [
-          0,
-          0,
-          10,
-          10
-        ],
-        [
-          9,
-          9,
-          2,
-          2
-        ]
-      ],
-      "width": 10,
-      "height": 10
+     "name": "caption",
+     "over_by": {
+      "bottom": 50
+     },
+     "fits_if_moved": true
     },
     {
-      "outside": [
-        1
-      ]
+     "name": "logo",
+     "over_by": {
+      "right": 60
+     },
+     "fits_if_moved": true
     }
-  ],
-  [
-    {},
-    null
-  ]
+   ]
+  }
+ ],
+ [
+  {
+   "width": 10,
+   "height": 10,
+   "boxes": {
+    "a": [
+     0,
+     0,
+     10,
+     10
+    ]
+   }
+  },
+  {
+   "passed": true,
+   "outside": []
+  }
+ ],
+ [
+  {
+   "width": 10,
+   "height": 10,
+   "boxes": {
+    "a": [
+     -1,
+     0,
+     12,
+     10
+    ]
+   }
+  },
+  {
+   "outside": [
+    {
+     "name": "a",
+     "over_by": {
+      "left": 1,
+      "right": 1
+     },
+     "fits_if_moved": false
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "width": 10,
+   "height": 10,
+   "margins": {
+    "left": 0.1
+   },
+   "boxes": {
+    "a": [
+     0.1,
+     0,
+     0.2,
+     1
+    ]
+   }
+  },
+  {
+   "passed": true
+  }
+ ],
+ [
+  {},
+  null
+ ],
+ [
+  {
+   "width": 10,
+   "height": 10,
+   "margins": {
+    "left": 5,
+    "right": 5
+   },
+   "boxes": {}
+  },
+  null
+ ],
+ [
+  {
+   "width": 10,
+   "height": 10,
+   "boxes": {
+    "a": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  null
+ ],
+ [
+  {
+   "width": 10,
+   "height": 10,
+   "boxes": {
+    "a": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  null
+ ],
+ [
+  {
+   "width": 0,
+   "height": 10,
+   "boxes": {}
+  },
+  null
+ ]
 ]
